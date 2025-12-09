@@ -57,14 +57,6 @@ Derivations → Structures → Concepts
 
 **Applicability:** Universal - applies to all model elements
 
-**Notes on Differences:**
-- Model_PRINCIPLES.md uses "Concepts/Structures/Derivations" terminology
-- AC___DC_Principles.md uses "Conceptual/Implementation" terminology (2-layer view)
-- Principles.md mentions "Conceptual/Implementation" with asterisk noting "*Representational layer in ISO 11179"
-- **Question:** How do the 2-layer and 3-layer views reconcile?
-
-
-
 > [!WARNING]
 > Anything below this message is not yet reviewed.
 
