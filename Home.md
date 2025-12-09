@@ -27,14 +27,12 @@ These principles define the fundamental structure and organization of the AC/DC 
 
 #### **A1: Layered Architecture with Unidirectional Dependencies**
 
-**Source:** Model_PRINCIPLES.md (GP-1), AC___DC_Principles.md (SP-1)
-
 **Statement:** The AC/DC metamodel SHALL maintain strict separation between layers with unidirectional dependency flow.
 
 **Three-Layer Structure:**
-- **Concepts (Bottom Layer):** Abstract definitions of biomedical, derivation, and analysis concepts
-- **Structures (Middle Layer):** Concrete data organization (dimensions, measures, attributes, cubes)
-- **Derivations (Top Layer):** Transformations and presentations (slices, methods, displays)
+- **Conceptual (Bottom Layer):** Abstract definitions of biomedical, derivation, and analysis concepts
+- **Structural (Middle Layer):** Concrete data organization (dimensions, measures, attributes, cubes)
+- **Implementation (Top Layer):** Transformations and presentations (slices, methods, displays)
 
 **Dependency Flow:**
 ```
@@ -64,6 +62,12 @@ Derivations → Structures → Concepts
 - AC___DC_Principles.md uses "Conceptual/Implementation" terminology (2-layer view)
 - Principles.md mentions "Conceptual/Implementation" with asterisk noting "*Representational layer in ISO 11179"
 - **Question:** How do the 2-layer and 3-layer views reconcile?
+
+
+
+> [!WARNING]
+> Anything below this message is not yet reviewed.
+
 
 ---
 
