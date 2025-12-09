@@ -701,58 +701,16 @@ Analysis Concept → Method → Display → Results
 ### 1. Analysis Concept Definition
 
 > [!IMPORTANT]
-> **Question** Can we define Analysis Concept as "A specification of a single analysis computation producing aggregated results from input data"?
+> **Question** Can we define Analysis Concept?
+> **Suggested answer** A specification of a single analysis computation producing aggregated results from input data
 
----
+### 2. Analysis-Only Slices
 
-## Questions for Clarification
+> [!IMPORTANT]
+> **Question** Should model allow slices with no method that are only used by Analysis Concepts?
+> **Suggested answer** Yes, allow - not all slices need derivations, some are just selection criteria for analysis inputs
 
-### Critical Questions (Must Resolve)
 
-**Q1: Layer Architecture Reconciliation**
-- **Question:** How do the 2-layer (Conceptual/Implementation) and 3-layer (Concepts/Structures/Derivations) views reconcile?
-- **Context:** Different source documents use different terminology
-- **Impact:** Fundamental to model definition
-- **Suggested Resolution:** 
-  - Define 3-layer as detailed architecture
-  - Define 2-layer as higher-level abstraction where Structures + Derivations = Implementation
-  - Or: Choose one as canonical and map other to it
-
-**Q2: Analysis Concept Definition**
-- **Question:** What exactly is an Analysis Concept? "Is it the entire sentence describing a single analysis?"
-- **Context:** Fundamental term lacks clear definition (Principles.md)
-- **Impact:** Cannot specify analyses without clear definition
-- **Suggested Definition:** "A specification of a single analysis computation that produces aggregated (non-subject-level) results from input data, including the analytical method, input slice(s), and output structure."
-
-**Q3: Method-First vs Concept-First**
-- **Question:** What comes first: Method or Derivation Concept? (Principles.md)
-- **Context:** GSK uses Method → Concept, alternative is Concept → Method
-- **Impact:** Affects how specifications are structured
-- **Suggested Resolution:** 
-  - Concept-first aligns with declarative principle
-  - Concepts define "what" to create
-  - Methods define "how" to create concepts
-  - Both views valid, but Concept-first is primary specification approach
-
-### High Priority Questions (Should Resolve)
-
-**Q4: Slice vs Context Terminology**
-- **Question:** Should we use "slice" or "context" for data subsets? (Principles.md)
-- **Context:** Terminology consistency needed
-- **Impact:** User communication and documentation
-- **Suggested Resolution:** Stick with "slice" (OLAP precedent, more specific)
-
-**Q5: Reified Concept Terminology**
-- **Question:** Do we need term "reified concept" or will it confuse people? (Principles.md)
-- **Context:** Technical jargon vs clarity
-- **Impact:** User comprehension
-- **Suggested Resolution:** Avoid "reified" in user-facing docs, use "implemented concept"
-
-**Q6: Analysis-Only Slices**
-- **Question:** Should model allow slices with no method that are only used by Analysis Concepts? (Principles.md)
-- **Context:** "To allow analyses to be performed on a slice of data that was not created by a Derivation Concept..."
-- **Impact:** Flexibility vs consistency
-- **Suggested Resolution:** Yes, allow - not all slices need derivations, some are just selection criteria for analysis inputs
 
 ### Medium Priority Questions (Nice to Resolve)
 
