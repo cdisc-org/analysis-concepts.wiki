@@ -234,18 +234,13 @@ These principles ensure reproducibility, quality, and trustworthiness of analyse
 
 ---
 
-> [!WARNING]
-> Anything below this message is not yet reviewed.
-
 #### **B2: Complete End-to-End Traceability**
 
-**Source:** Model_PRINCIPLES.md (GP-3), AC___DC_Principles.md (implicitly in SP-1)
-
-**Statement:** Every result SHALL be fully traceable backward through derivations, structure to source concepts.
+**Statement:** Every result SHALL be fully traceable backward through implementation, structure to source concepts.
 
 **Traceability Chain:**
 ```
-Display → Method → Slice → Cube → Measure → Concept
+Display → Analysis Results → Method → Measure → Slice → Cube → Concept
 ```
 
 **Requirements:**
@@ -267,8 +262,6 @@ Display → Method → Slice → Cube → Measure → Concept
 ---
 
 #### **B3: Explicit and Automated Quality Rules**
-
-**Source:** Model_PRINCIPLES.md (GP-8)
 
 **Statement:** Analysis checks, validation rules, and constraints SHALL be explicitly specified and automatically verified.
 
@@ -299,8 +292,6 @@ Display → Method → Slice → Cube → Measure → Concept
 ---
 
 #### **B4: Precision in Specification**
-
-**Source:** Principles.md (Rationale section)
 
 **Statement:** Standardized structure SHALL enforce precision in specifying analysis and derivation settings and assumptions.
 
@@ -349,13 +340,15 @@ Display → Method → Slice → Cube → Measure → Concept
 
 **Applicability:** Applies to derivation concept definitions
 
-**Notes on Differences:**
-- Principles.md asks: "What comes first: Method or Derivation Concept?"
-- GSK approach: dataset = sequence of Methods creating Derivation Concepts
-- Alternative: dataset = collection of Derivation Concepts defined by Methods
-- **Question:** Which approach is preferred?
-
 ---
+
+
+
+
+
+> [!WARNING]
+> Anything below this message is not yet reviewed.
+
 
 ### Category C: Standards Compliance Principles
 
