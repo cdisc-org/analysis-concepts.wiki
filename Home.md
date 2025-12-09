@@ -57,15 +57,9 @@ Implementations → Structures → Concepts
 
 **Applicability:** Universal - applies to all model elements
 
-> [!WARNING]
-> Anything below this message is not yet reviewed.
-
-
 ---
 
 #### **A2: Concept Independence from Study Context**
-
-**Source:** AC___DC_Principles.md (SP-1), Principles.md (Layers section)
 
 **Statement:** Concepts SHALL be defined independent of specific studies, data standards, and implementation details.
 
@@ -75,8 +69,8 @@ Implementations → Structures → Concepts
 - Human-readable
 - Independent of SDTM, ADaM, or other standards
 
-**Contrast with Implementation:**
-- Implementation is context-dependent
+**Contrast with Structures and Implementation:**
+- Structures and Implementation are context-dependent
 - Machine-readable and executable
 - Instantiated in specific data standards
 
@@ -93,14 +87,12 @@ Implementations → Structures → Concepts
 
 #### **A3: Implementation Linkage to Standards**
 
-**Source:** AC___DC_Principles.md (SP-2), Principles.md (definitions)
-
-**Statement:** Every implementation SHALL link to concrete data standards (SDTM, ADaM) and be machine-executable.
+**Statement:** Every implementation SHALL link to concrete data standards (SDTM, ADaM) through structures and be machine-executable.
 
 **Requirements:**
-- Implementations are representations of concepts in data standards
+- Implementations are representations of concepts in code
 - Must be machine-readable
-- Must specify concrete mappings
+- Require concrete mappings
 - Must be executable by computational systems
 
 **Rationale:**
@@ -116,8 +108,6 @@ Implementations → Structures → Concepts
 ---
 
 #### **A4: Clear Separation Between Analysis and Derivation**
-
-**Source:** AC___DC_Principles.md (SP-3), Principles.md (definitions)
 
 **Statement:** The model SHALL distinguish between subject-level derivations and non-subject-level analyses.
 
@@ -137,8 +127,6 @@ Implementations → Structures → Concepts
 ---
 
 #### **A5: Cube-Based Data Organization**
-
-**Source:** AC___DC_Principles.md (SP-5), Model_PRINCIPLES.md (GP-1)
 
 **Statement:** Data SHALL be organized as multi-dimensional cubes with dimensions, measures, and attributes.
 
@@ -161,8 +149,6 @@ Implementations → Structures → Concepts
 
 #### **A6: Slice-Based Subsetting**
 
-**Source:** AC___DC_Principles.md (SP-7), Principles.md (definitions)
-
 **Statement:** Data subsets SHALL be defined declaratively as slices by fixing dimension values or applying filters.
 
 **Requirements:**
@@ -181,9 +167,10 @@ Implementations → Structures → Concepts
 
 **Applicability:** Applies to all data subsetting
 
-**Notes on Differences:**
-- Principles.md asks: "do we use the term slice for a subset... Or is the term context better?"
-- **Question:** Is "slice" the final terminology choice?
+> [!WARNING]
+> Anything below this message is not yet reviewed.
+
+
 
 ---
 
