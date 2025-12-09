@@ -489,17 +489,6 @@ These principles ensure alignment with industry and regulatory standards.
 
 ---
 
-
-> [!WARNING]
-> Anything below this message is not yet reviewed.
-
-
-
-
-
-
-
-
 ### Category D: Design Philosophy Principles
 
 These principles reflect the guiding values and approaches for the model.
@@ -507,8 +496,6 @@ These principles reflect the guiding values and approaches for the model.
 ---
 
 #### **D1: Declarative Analysis Specification**
-
-**Source:** Model_PRINCIPLES.md (GP-6), AC___DC_Principles.md (SP-6, SP-7)
 
 **Statement:** Analyses and derivations SHALL be specified declaratively ("what" not "how"), with implementations providing the "how."
 
@@ -538,8 +525,6 @@ These principles reflect the guiding values and approaches for the model.
 
 #### **D2: Keep It Simple, Stupid (KISS)**
 
-**Source:** Principles.md (KISS section)
-
 **Statement:** Whenever possible, simplicity is a design goal, though some complexity is unavoidable.
 
 **Approach:**
@@ -561,8 +546,6 @@ These principles reflect the guiding values and approaches for the model.
 ---
 
 #### **D3: Extensible Core with Progressive Refinement**
-
-**Source:** Model_PRINCIPLES.md (GP-5)
 
 **Statement:** The model SHALL provide minimal core elements with extension mechanisms for specialized needs.
 
@@ -592,8 +575,6 @@ These principles reflect the guiding values and approaches for the model.
 
 #### **D4: Common Language for Collaboration**
 
-**Source:** Principles.md (Rationale section)
-
 **Statement:** The model SHALL provide common language between statisticians, clinicians, data managers, programmers, and stakeholders.
 
 **Stakeholder Benefits:**
@@ -612,6 +593,16 @@ These principles reflect the guiding values and approaches for the model.
 **Priority:** HIGH - Team effectiveness
 
 **Applicability:** Universal - affects all usage
+
+
+
+
+> [! CAUTION]
+> Anything below this message is not yet reviewed.
+
+
+
+
 
 ---
 
