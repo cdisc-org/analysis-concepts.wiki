@@ -213,7 +213,7 @@ These principles ensure reproducibility, quality, and trustworthiness of analyse
 > [!IMPORTANT]
 > **Question** Is this true for cubes? Can a method not take a cube as input and then add records or variables to that cube?
 
-**DAG* Structure Rules:**
+**DAG * Structure Rules:**
 1. Source cubes are roots (no dependencies)
 2. Derived cubes depend on upstream cubes
 3. Result cubes are downstream of derived cubes
