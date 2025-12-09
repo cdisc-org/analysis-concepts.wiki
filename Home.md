@@ -342,14 +342,6 @@ Display → Analysis Results → Method → Measure → Slice → Cube → Conce
 
 ---
 
-
-
-
-
-> [!WARNING]
-> Anything below this message is not yet reviewed.
-
-
 ### Category C: Standards Compliance Principles
 
 These principles ensure alignment with industry and regulatory standards.
@@ -357,8 +349,6 @@ These principles ensure alignment with industry and regulatory standards.
 ---
 
 #### **C1: CDISC Standards Alignment**
-
-**Source:** Model_PRINCIPLES.md (GP-4), AC___DC_Principles.md (SP-2, SP-4)
 
 **Statement:** The AC/DC model SHALL align with CDISC standards (USDM, SDTM, ADaM, ARS) while providing higher-level abstraction.
 
@@ -406,8 +396,6 @@ These principles ensure alignment with industry and regulatory standards.
 
 #### **C2: Regulatory Framework Compliance**
 
-**Source:** Model_PRINCIPLES.md (GP-7), AC___DC_Principles.md (implicitly)
-
 **Statement:** The model SHALL support compliance with GxP, ICH guidelines, and regulatory requirements.
 
 **ICH E9(R1) Estimand Framework:**
@@ -444,8 +432,6 @@ These principles ensure alignment with industry and regulatory standards.
 
 #### **C3: Scope Boundary Management**
 
-**Source:** AC___DC_Principles.md (SP-8, SP-9)
-
 **Statement:** The model SHALL explicitly define what is in scope vs out of scope.
 
 **IN SCOPE:**
@@ -478,8 +464,6 @@ These principles ensure alignment with industry and regulatory standards.
 
 #### **C4: Standards Interoperability**
 
-**Source:** Principles.md (Rationale section), AC___DC_Principles.md (SP-2)
-
 **Statement:** Standardized structure SHALL allow interchange of specifications between systems and organizations.
 
 **Requirements:**
@@ -504,6 +488,17 @@ These principles ensure alignment with industry and regulatory standards.
 **Applicability:** Applies to specification format and exchange
 
 ---
+
+
+> [!WARNING]
+> Anything below this message is not yet reviewed.
+
+
+
+
+
+
+
 
 ### Category D: Design Philosophy Principles
 
