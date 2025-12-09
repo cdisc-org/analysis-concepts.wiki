@@ -595,14 +595,6 @@ These principles reflect the guiding values and approaches for the model.
 **Applicability:** Universal - affects all usage
 
 
-
-> [!CAUTION]
-> Anything below this message is not yet reviewed.
-
-
-
-
-
 ---
 
 ### Category E: Operational Principles
@@ -612,8 +604,6 @@ These principles guide implementation, tooling, and usage.
 ---
 
 #### **E1: LinkML as Modeling Language**
-
-**Source:** Principles.md (Modeling Language section)
 
 **Statement:** LinkML SHALL be used as the modeling language instead of UML.
 
@@ -636,8 +626,6 @@ These principles guide implementation, tooling, and usage.
 ---
 
 #### **E2: Machine Readability and Automation**
-
-**Source:** Principles.md (Rationale section), AC___DC_Principles.md (SP-6)
 
 **Statement:** Specifications SHALL be machine-readable to enable automated validation and code generation.
 
@@ -662,8 +650,6 @@ These principles guide implementation, tooling, and usage.
 
 #### **E3: Clear Linkage Through Model Layers**
 
-**Source:** Principles.md (Rationale section), Model_PRINCIPLES.md (GP-3)
-
 **Statement:** The model SHALL provide clear linkage from results to objectives/endpoints in USDM and vice versa.
 
 **Traceability Path:**
@@ -686,8 +672,6 @@ Analysis Concept → Method → Display → Results
 
 #### **E4: Tool-Hidden Complexity**
 
-**Source:** Principles.md (KISS section)
-
 **Statement:** Unavoidable complexity SHALL be hidden from end-users by tools.
 
 **Approach:**
@@ -707,6 +691,11 @@ Analysis Concept → Method → Display → Results
 **Applicability:** Applies to tooling and interfaces
 
 ---
+
+
+> [!CAUTION]
+> Anything below this message is not yet reviewed.
+
 
 ## Points of Difference Analysis
 
