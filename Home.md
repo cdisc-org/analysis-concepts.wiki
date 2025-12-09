@@ -701,13 +701,13 @@ Analysis Concept → Method → Display → Results
 ### 1. Analysis Concept Definition
 
 > [!IMPORTANT]
-> **Question** Can we define Analysis Concept?
+> **Question** Can we define Analysis Concept?\
 > **Suggested answer** A specification of a single analysis computation producing aggregated results from input data
 
 ### 2. Analysis-Only Slices
 
 > [!IMPORTANT]
-> **Question** Should model allow slices with no method that are only used by Analysis Concepts?
+> **Question** Should model allow slices with no method that are only used by Analysis Concepts?\
 > **Suggested answer** Yes, allow - not all slices need derivations, some are just selection criteria for analysis inputs
 
 
