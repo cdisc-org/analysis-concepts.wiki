@@ -213,13 +213,13 @@ These principles ensure reproducibility, quality, and trustworthiness of analyse
 > [!IMPORTANT]
 > **Question** Is this true for cubes? Can a method not take a cube as input and then add records or variables to that cube?
 
-**DAG[^1] Structure Rules:**
+**DAG* Structure Rules:**
 1. Source cubes are roots (no dependencies)
 2. Derived cubes depend on upstream cubes
 3. Result cubes are downstream of derived cubes
 4. No cube may depend (directly or transitively) on itself
 
-[^1]: Directed Acyclic Graph - graph structure with no cycles
+\* Directed Acyclic Graph - graph structure with no cycles
 
 **Rationale:**
 - Clear data lineage
