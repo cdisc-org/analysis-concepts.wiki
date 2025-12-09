@@ -1,9 +1,11 @@
 > [!CAUTION]
 > This is a work in progress!
 
-# AC/DC Model - Principles
+# AC/DC Model
 
-## Classification Framework
+## Principles
+
+### Principle Classification Framework
 
 Principles are classified into 5 categories based on their primary concern:
 
@@ -17,11 +19,9 @@ Principles are classified into 5 categories based on their primary concern:
 
 ---
 
-## Consolidated Principles
-
 ### Category A: Architectural Principles
 
-These principles define the fundamental structure and organization of the AC/DC metamodel.
+These principles define the fundamental structure and organization of the AC/DC model.
 
 ---
 
