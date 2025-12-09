@@ -714,53 +714,8 @@ Analysis Concept → Method → Display → Results
 
 > [!IMPORTANT]
 > **Question** What are the main goals of the AC/DC model?\
-> **Suggested answer**\
+> **Suggested answer**
 > - Enable reproducible clinical trial analyses
 > - Provide standard interchange format
 > - Support regulatory compliance
 > - Facilitate cross-organizational collaboration
-
-**Q8: Extension Mechanisms**
-- **Question:** What are the specific extension mechanisms for GP-5 (Extensible Core)?
-- **Context:** Principle stated but mechanisms not detailed
-- **Impact:** Model evolution capability
-- **Suggested Exploration:** Define extension points, versioning, backward compatibility rules
-
-**Q9: Quality Rule Catalog**
-- **Question:** What is the complete catalog of quality rules for GP-8?
-- **Context:** Examples given but not comprehensive list
-- **Impact:** Implementation of validation engine
-- **Suggested Action:** Develop comprehensive quality rule catalog
-
-### Context & Background Questions
-
-**Q10: Source Document Context**
-- **Question:** What were the 5 CDISC ADaM examples analyzed?
-- **Context:** Model_PRINCIPLES.md references Model_COMPARISON.md analysis
-- **Scope:** Understanding evidence base
-- **Relevance:** Validating principles against real-world examples
-
-**Q11: eSAP Template Context**
-- **Question:** What is the eSAP Template referenced?
-- **Context:** Model_PRINCIPLES.md references eSAP_DOMAIN_DESIGN.md
-- **Scope:** Understanding domain-driven design analysis
-- **Relevance:** Domain design patterns and anti-patterns
-
-**Q12: Intended Users**
-- **Question:** Who are the primary intended users of AC/DC specifications?
-- **Context:** Understanding audience for documentation and tooling
-- **Scope:** Statisticians? Programmers? Both? Regulators?
-- **Relevance:** Affects terminology choices, documentation level, tool design
-
-**Q13: Implementation Timeline**
-- **Question:** What is the timeline for AC/DC model implementation?
-- **Context:** Understanding urgency of resolving open questions
-- **Scope:** Planning for principle finalization and tooling development
-
-**Q14: Relationship to Other Initiatives**
-- **Question:** How does AC/DC relate to other CDISC initiatives (e.g., COSA, Dataset-XML, Define-XML)?
-- **Context:** Understanding ecosystem positioning
-- **Relevance:** Integration and compatibility planning
-
----
-
