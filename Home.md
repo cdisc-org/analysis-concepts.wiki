@@ -710,19 +710,15 @@ Analysis Concept → Method → Display → Results
 > **Question** Should model allow slices with no method that are only used by Analysis Concepts?\
 > **Suggested answer** Yes, allow - not all slices need derivations, some are just selection criteria for analysis inputs
 
+### 3. Main Goals
 
-
-### Medium Priority Questions (Nice to Resolve)
-
-**Q7: Goals Section**
-- **Question:** What are the specific goals for AC/DC model?
-- **Context:** Principles.md has "Goals" section marked "Needs work!"
-- **Impact:** Strategic clarity
-- **Suggested Content:** 
-  - Enable reproducible clinical trial analyses
-  - Provide standard interchange format
-  - Support regulatory compliance
-  - Facilitate cross-organizational collaboration
+> [!IMPORTANT]
+> **Question** What are the main goals of the AC/DC model?\
+> **Suggested answer**\
+> - Enable reproducible clinical trial analyses
+> - Provide standard interchange format
+> - Support regulatory compliance
+> - Facilitate cross-organizational collaboration
 
 **Q8: Extension Mechanisms**
 - **Question:** What are the specific extension mechanisms for GP-5 (Extensible Core)?
