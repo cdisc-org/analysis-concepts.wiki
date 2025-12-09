@@ -1,9 +1,7 @@
-# AC/DC Model
+> [!CAUTION]
+> Advises about risks or negative outcomes of certain actions.
 
-
-
-
-## Principles
+# AC/DC Model - Principles
 
 Principles are classified into 5 categories based on their primary concern:
 
