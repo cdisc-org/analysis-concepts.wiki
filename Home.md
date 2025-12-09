@@ -1,59 +1,7 @@
 > [!CAUTION]
 > This is a work in progress!
 
-# AC/DC Model - Consolidated Principles
-
-**Document Purpose:** This document consolidates all unique principles from three source documents, classifies them by category, identifies points of difference, and provides analysis of prioritization and applicability.
-
-**Source Documents:**
-1. `AC___DC_Principles.md` - Scope principles focused on modeling approach
-2. `Model_PRINCIPLES.md` - Guiding principles (GP-1 through GP-8) 
-3. `Principles.md` - Foundational definitions, goals, and rationale
-
-**Consolidation Date:** 2025-12-09
-
-**Status:** CONSOLIDATED - OPEN FOR REVIEW
-
----
-
-## Table of Contents
-
-1. [Executive Summary](#executive-summary)
-2. [Classification Framework](#classification-framework)
-3. [Consolidated Principles](#consolidated-principles)
-   - [Category A: Architectural Principles](#category-a-architectural-principles)
-   - [Category B: Data & Analysis Integrity Principles](#category-b-data--analysis-integrity-principles)
-   - [Category C: Standards Compliance Principles](#category-c-standards-compliance-principles)
-   - [Category D: Design Philosophy Principles](#category-d-design-philosophy-principles)
-   - [Category E: Operational Principles](#category-e-operational-principles)
-4. [Points of Difference Analysis](#points-of-difference-analysis)
-5. [Prioritization Analysis](#prioritization-analysis)
-6. [Applicability Analysis](#applicability-analysis)
-7. [Questions for Clarification](#questions-for-clarification)
-8. [Appendix: Source Mapping](#appendix-source-mapping)
-
----
-
-## Executive Summary
-
-This consolidation identifies **24 unique principles** across three source documents:
-- **8 formal Guiding Principles (GP-1 through GP-8)** from Model_PRINCIPLES.md
-- **16 additional scope and design principles** from AC___DC_Principles.md and Principles.md
-
-The principles fall into 5 major categories:
-1. **Architectural** (7 principles) - Structure and organization
-2. **Data & Analysis Integrity** (5 principles) - Reproducibility and quality
-3. **Standards Compliance** (4 principles) - Regulatory and industry alignment
-4. **Design Philosophy** (4 principles) - Guiding philosophies
-5. **Operational** (4 principles) - Implementation and usage
-
-**Key Differences Identified:**
-- Terminology variations (slice vs context, reified concept)
-- Modeling approach questions (method-first vs concept-first)
-- Layer definitions (conceptual/implementation vs three-layer architecture)
-- Scope boundaries (what's in vs out of AC/DC model)
-
----
+# AC/DC Model - Principles
 
 ## Classification Framework
 
