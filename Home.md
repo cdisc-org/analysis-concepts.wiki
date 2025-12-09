@@ -167,16 +167,9 @@ Implementations → Structures → Concepts
 
 **Applicability:** Applies to all data subsetting
 
-> [!WARNING]
-> Anything below this message is not yet reviewed.
-
-
-
 ---
 
 #### **A7: Method Input/Output/Argument Structure**
-
-**Source:** AC___DC_Principles.md (SP-6), Principles.md (definitions)
 
 **Statement:** All methods SHALL explicitly declare inputs, outputs, and arguments.
 
@@ -217,11 +210,16 @@ These principles ensure reproducibility, quality, and trustworthiness of analyse
 3. Methods produce new outputs - never modify inputs
 4. No cube SHALL appear as both input and output of same method
 
-**DAG Structure Rules:**
+> [!IMPORTANT]
+> **Question** Is this true for cubes? Can a method not take a cube as input and then add records or variables to that cube?
+
+**DAG[^1] Structure Rules:**
 1. Source cubes are roots (no dependencies)
 2. Derived cubes depend on upstream cubes
 3. Result cubes are downstream of derived cubes
 4. No cube may depend (directly or transitively) on itself
+
+[^1]: Directed Acyclic Graph - graph structure with no cycles
 
 **Rationale:**
 - Clear data lineage
@@ -235,6 +233,9 @@ These principles ensure reproducibility, quality, and trustworthiness of analyse
 **Applicability:** Universal - applies to all derivations and analyses
 
 ---
+
+> [!WARNING]
+> Anything below this message is not yet reviewed.
 
 #### **B2: Complete End-to-End Traceability**
 
