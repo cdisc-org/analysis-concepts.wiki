@@ -27,23 +27,23 @@ These principles define the fundamental structure and organization of the AC/DC 
 
 #### **A1: Layered Architecture with Unidirectional Dependencies**
 
-**Statement:** The AC/DC metamodel SHALL maintain strict separation between layers with unidirectional dependency flow.
+**Statement:** The AC/DC model SHALL maintain strict separation between layers with unidirectional dependency flow.
 
 **Three-Layer Structure:**
-- **Conceptual (Bottom Layer):** Abstract definitions of biomedical, derivation, and analysis concepts
-- **Structural (Middle Layer):** Concrete data organization (dimensions, measures, attributes, cubes)
+- **Concepts (Bottom Layer):** Abstract definitions of biomedical, derivation, and analysis concepts
+- **Structures (Middle Layer):** Concrete data organization (dimensions, measures, attributes, cubes)
 - **Implementation (Top Layer):** Transformations and presentations (slices, methods, displays)
 
 **Dependency Flow:**
 ```
-Derivations → Structures → Concepts
-       (depend_on)   (depend_on)
+Implementations → Structures → Concepts
+           (depend_on)  (depend_on)
 ```
 
 **Rules:**
-1. Concepts SHALL NOT reference structures or derivations
-2. Structures SHALL ONLY reference concepts, NOT derivations
-3. Derivations MAY reference both structures and concepts
+1. Concepts SHALL NOT reference structures or implementations
+2. Structures SHALL ONLY reference concepts, NOT implementations
+3. Implementations MAY reference both structures and concepts
 4. Elements must belong to exactly one layer
 
 **Rationale:**
@@ -222,7 +222,7 @@ These principles ensure reproducibility, quality, and trustworthiness of analyse
 
 **Source:** Model_PRINCIPLES.md (GP-2)
 
-**Statement:** The AC/DC metamodel SHALL ensure reproducible analyses with clear metadata lineage through immutable entities and directed acyclic dependencies.
+**Statement:** The AC/DC model SHALL ensure reproducible analyses with clear metadata lineage through immutable entities and directed acyclic dependencies.
 
 **Immutability Rules:**
 1. Cubes are immutable - operations produce new cubes
@@ -379,7 +379,7 @@ These principles ensure alignment with industry and regulatory standards.
 
 **Source:** Model_PRINCIPLES.md (GP-4), AC___DC_Principles.md (SP-2, SP-4)
 
-**Statement:** The AC/DC metamodel SHALL align with CDISC standards (USDM, SDTM, ADaM, ARS) while providing higher-level abstraction.
+**Statement:** The AC/DC model SHALL align with CDISC standards (USDM, SDTM, ADaM, ARS) while providing higher-level abstraction.
 
 **CDISC Standards Integration:**
 
@@ -427,7 +427,7 @@ These principles ensure alignment with industry and regulatory standards.
 
 **Source:** Model_PRINCIPLES.md (GP-7), AC___DC_Principles.md (implicitly)
 
-**Statement:** The metamodel SHALL support compliance with GxP, ICH guidelines, and regulatory requirements.
+**Statement:** The model SHALL support compliance with GxP, ICH guidelines, and regulatory requirements.
 
 **ICH E9(R1) Estimand Framework:**
 - Treatment variable
@@ -487,7 +487,7 @@ These principles ensure alignment with industry and regulatory standards.
 **Rationale:**
 - Clear boundaries prevent scope creep
 - Leverage existing standards where appropriate
-- Focus on metamodel's unique value
+- Focus on model's unique value
 
 **Priority:** HIGH - Prevents confusion
 
@@ -588,7 +588,7 @@ These principles reflect the guiding values and approaches for the model.
 
 **Source:** Model_PRINCIPLES.md (GP-5)
 
-**Statement:** The metamodel SHALL provide minimal core elements with extension mechanisms for specialized needs.
+**Statement:** The model SHALL provide minimal core elements with extension mechanisms for specialized needs.
 
 **Core Philosophy:**
 - Minimal viable core
