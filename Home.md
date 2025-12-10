@@ -290,9 +290,6 @@ These principles ensure reproducibility, quality, and trustworthiness of analyse
 3. Methods produce new outputs - never modify inputs
 4. No cube SHALL appear as both input and output of same method
 
-> [!IMPORTANT]
-> **Question** Is this true for cubes? Can a method not take a cube as input and then add records or variables to that cube?
-
 **DAG * Structure Rules:**
 1. Source cubes are roots (no dependencies)
 2. Derived cubes depend on upstream cubes
