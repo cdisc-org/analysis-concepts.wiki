@@ -192,6 +192,86 @@ Implementations → Structures → Concepts
 
 ---
 
+#### **A8: Universal Connector Architecture**
+
+> [!NOTE]
+> **PROPOSED by KWL** - Pending review and approval.
+> See: `model/semantic-define-json-approach/WIKI_PROPOSAL_UNIVERSAL_CONNECTOR.md`
+
+**Statement:** DataConcepts SHALL serve as the universal abstraction layer connecting analytical structures to external domain models.
+
+**Requirements:**
+- Cube elements (Dimensions, Measures, Attributes) SHALL reference DataConcepts via `is_a` relationships, NOT domain-specific variables directly
+- DataConcepts SHALL support simultaneous mappings to multiple external models (ADaM, SDTM, USDM, ARS, or proprietary)
+- Adding support for a new domain model SHALL NOT require changes to existing cube structures or templates
+- Templates SHALL be expressed in terms of DataConcepts, enabling portability across organizations
+- Execution engines SHALL resolve DataConcept references to domain-specific variables through explicit mapping declarations
+- The same DataConcept MAY map to different representations in different domain models
+
+**Architecture Diagram:**
+
+```text
+┌───────────┐   ┌───────────┐   ┌───────────┐   ┌───────────┐
+│   ADaM    │   │   SDTM    │   │   USDM    │   │    ARS    │
+│  USUBJID  │   │  SUBJID   │   │  Subject  │   │  Result   │
+│   CHG     │   │           │   │           │   │           │
+└───────────┘   └───────────┘   └───────────┘   └───────────┘
+     EXTERNAL DOMAIN MODELS (Pluggable)
+        ▲               ▲                ▲                ▲
+        │               │                │                │
+        │          maps_to          maps_to          maps_to
+        │               │                │                │
+┌─────────────────────────────────────────────────────────────────┐
+│                      DATA CONCEPTS                              │
+│              (Universal Abstraction Layer)                      │
+│                                                                 │
+│  ┌──────────────────────────────────────────────────────────┐  │
+│  │  DataConcept: "subject"                                  │  │
+│  │    description: "Study participant"                      │  │
+│  │    mappings:                                             │  │
+│  │      adam_variable: USUBJID                              │  │
+│  │      sdtm_variable: SUBJID                               │  │
+│  │      usdm_element: StudySubject                          │  │
+│  └──────────────────────────────────────────────────────────┘  │
+└─────────────────────────────────────────────────────────────────┘
+        ▲               ▲                ▲
+        │               │                │
+        │          ┌────┴────┐      ┌────┴────┐
+        │          │  is_a   │      │  is_a   │
+        │          └─────────┘      └─────────┘
+        │               │                │
+┌───────┼───────────────┼────────────────┼────────────────────────┐
+│       │               │                │                        │
+│  ┌────┴────┐    ┌─────┴─────┐    ┌─────┴─────┐                 │
+│  │  Cube   │    │ Dimension │    │  Measure  │                 │
+│  └─────────┘    └───────────┘    └───────────┘                 │
+│                    ANALYTICAL STRUCTURES                        │
+└─────────────────────────────────────────────────────────────────┘
+```
+
+**Rationale:**
+1. Provides the mechanism (HOW) for achieving C1 and C4
+2. Enables portable templates
+3. Supports multi-standard compliance
+4. Future-proofs against new standards
+5. Decouples analytical logic from data standard specifics
+
+**Relationship to Other Principles:**
+
+| Principle | Relationship |
+|-----------|--------------|
+| **A1: Layered Architecture** | DataConcepts ARE the Concepts layer; this principle specifies their connector role |
+| **A2: Concept Independence** | This principle explains HOW concepts remain independent (via abstraction layer) |
+| **C1: CDISC Alignment** | Universal Connector is the MECHANISM for achieving CDISC alignment |
+| **C4: Interoperability** | Universal Connector ENABLES standards interoperability |
+| **D3: Progressive Refinement** | Mappings can be added progressively (ADaM first, then SDTM, etc.) |
+
+**Priority:** CRITICAL - Foundational to achieving C1 (CDISC Alignment) and C4 (Interoperability)
+
+**Applicability:** Universal - applies to all model elements
+
+---
+
 ### Category B: Data & Analysis Integrity Principles
 
 These principles ensure reproducibility, quality, and trustworthiness of analyses.
@@ -339,6 +419,100 @@ Display → Analysis Results → Method → Measure → Slice → Cube → Conce
 **Priority:** MEDIUM - Design quality
 
 **Applicability:** Applies to derivation concept definitions
+
+---
+
+#### **B6: Modular Derivation Composition**
+
+> [!NOTE]
+> **PROPOSED by KWL** - Pending review and approval.
+> This principle extends B5 (Atomicity) by addressing how atomic derivations compose into dependency chains.
+
+**Statement:** Derivation concepts SHALL be composable through explicit dependency declarations, forming directed acyclic graphs (DAGs) that enable reuse across analyses.
+
+**Requirements:**
+- Derivation Concepts SHALL declare their upstream dependencies (input DCs)
+- Derivation Concepts MAY be reused as inputs to multiple downstream DCs or ACs
+- Execution engines SHALL resolve dependencies and execute in topological order
+- The same DC template SHALL produce consistent results regardless of which downstream consumer uses it
+- Dependency declarations SHALL be explicit and machine-readable
+
+**Derivation Dependency Chain Example:**
+
+```text
+ANCOVA Analysis requires:
+├── CHG (ChangeFromBaseline) ← depends on AVAL, BASE
+│   ├── AVAL (AnalysisValue) ← depends on SDTM source
+│   └── BASE (BaselineValue) ← depends on AVAL, ABLFL
+│       └── ABLFL (BaselineFlag) ← depends on visit timing rules
+├── PopulationFlags (EFFFL/ITTFL) ← depends on inclusion criteria
+└── LOCFImputation ← depends on AVAL, time ordering
+```
+
+**Composition Pattern:**
+
+```text
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                    DERIVATION CONCEPT GRAPH (DAG)                           │
+│                                                                             │
+│   ┌──────────┐     ┌──────────┐                                            │
+│   │  SDTM    │     │  Visit   │                                            │
+│   │  Source  │     │  Timing  │                                            │
+│   └────┬─────┘     └────┬─────┘                                            │
+│        │                │                                                   │
+│        ▼                ▼                                                   │
+│   ┌──────────┐     ┌──────────┐                                            │
+│   │   AVAL   │     │  ABLFL   │                                            │
+│   │ (DC)     │     │  (DC)    │                                            │
+│   └────┬─────┘     └────┬─────┘                                            │
+│        │                │                                                   │
+│        ├────────────────┤                                                   │
+│        │                │                                                   │
+│        ▼                ▼                                                   │
+│   ┌──────────┐     ┌──────────┐                                            │
+│   │  LOCF    │     │   BASE   │                                            │
+│   │  (DC)    │     │   (DC)   │                                            │
+│   └────┬─────┘     └────┬─────┘                                            │
+│        │                │                                                   │
+│        │                ├───────────────┐                                   │
+│        │                │               │                                   │
+│        │                ▼               ▼                                   │
+│        │           ┌──────────┐    ┌──────────┐                            │
+│        │           │   CHG    │    │  ANCOVA  │                            │
+│        │           │   (DC)   │    │   (AC)   │                            │
+│        │           └────┬─────┘    └──────────┘                            │
+│        │                │               ▲                                   │
+│        └────────────────┴───────────────┘                                   │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+```
+
+**Benefits:**
+- **Reusability:** Define AVAL once, use in BASE, CHG, LOCF, and multiple analyses
+- **Consistency:** Same derivation logic applied everywhere
+- **Parallelization:** Independent branches can execute concurrently
+- **Provenance:** Clear lineage from final analysis to source data
+- **Testability:** Each DC can be validated independently
+- **Maintainability:** Change in one DC propagates correctly to all dependents
+
+**Relationship to Other Principles:**
+
+| Principle | Relationship |
+|-----------|--------------|
+| **B1: Reproducibility** | Composition through DAG ensures reproducible execution order |
+| **B2: Traceability** | Dependency declarations provide explicit lineage |
+| **B5: Atomicity** | B6 explains how atomic DCs (B5) combine into complete derivations |
+| **A4: Analysis/Derivation Separation** | DCs compose to feed ACs at the boundary |
+
+**Rationale:**
+- Complex clinical derivations require multiple steps (SDTM → AVAL → BASE → CHG)
+- Without explicit composition, derivation logic is duplicated or inconsistent
+- DAG structure enables automated dependency resolution and execution planning
+- Reuse across analyses reduces errors and maintenance burden
+
+**Priority:** HIGH - Enables practical implementation of atomic derivations (B5)
+
+**Applicability:** Applies to all derivation concept definitions and their relationships
 
 ---
 
@@ -654,7 +828,7 @@ These principles guide implementation, tooling, and usage.
 
 **Traceability Path:**
 ```
-USDM Objective → Endpoint → Estimand → 
+USDM Objective → Endpoint → Estimand →
 Analysis Concept → Method → Display → Results
 ```
 
