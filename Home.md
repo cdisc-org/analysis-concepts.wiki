@@ -30,9 +30,9 @@ These principles define the fundamental structure and organization of the AC/DC 
 **Statement:** The AC/DC model SHALL maintain strict separation between layers with unidirectional dependency flow.
 
 **Three-Layer Structure:**
-- **Concepts (Bottom Layer):** Abstract definitions of biomedical, derivation, and analysis concepts
-- **Structures (Middle Layer):** Concrete data organization
-- **Implementation (Top Layer):** Transformations and presentations
+- **Concepts:** Abstract definitions of biomedical, derivation, and analysis concepts
+- **Structures:** Concrete data organization
+- **Implementation:** Transformations and presentations
 
 **Dependency Flow:**
 ```
