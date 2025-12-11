@@ -31,8 +31,8 @@ These principles define the fundamental structure and organization of the AC/DC 
 
 **Three-Layer Structure:**
 - **Concepts (Bottom Layer):** Abstract definitions of biomedical, derivation, and analysis concepts
-- **Structures (Middle Layer):** Concrete data organization (dimensions, measures, attributes, cubes)
-- **Implementation (Top Layer):** Transformations and presentations (slices, methods, displays)
+- **Structures (Middle Layer):** Concrete data organization
+- **Implementation (Top Layer):** Transformations and presentations
 
 **Dependency Flow:**
 ```
