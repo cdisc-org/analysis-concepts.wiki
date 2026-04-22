@@ -3,7 +3,7 @@
   * [Git Beginner's Guide](https://github.com/cdisc-org/analysis-concepts/wiki/Git-Beginner's-Guide)
   * [Helpful Commands](https://github.com/cdisc-org/analysis-concepts/wiki/Git-Helpful-Commands)
   * [Git Cheat Sheet](https://github.com/cdisc-org/analysis-concepts/wiki/Git-Cheat-Sheet)
-  * [Submodules]()
+  * [Submodules](https://github.com/cdisc-org/analysis-concepts/wiki/Git-Submodules)
   * [Contributing to a Repository]()
   * [Something Went Wrong]()
   * [Securing Pull Requests]()
