@@ -6,7 +6,7 @@
   * [Submodules](https://github.com/cdisc-org/analysis-concepts/wiki/Git-Submodules)
   * [Contributing to a Repository](https://github.com/cdisc-org/analysis-concepts/wiki/Contributing-to-a-GitHub-Repository)
   * [Something Went Wrong](https://github.com/cdisc-org/analysis-concepts/wiki/Something-Went-Wrong)
-  * [Securing Pull Requests]()
+  * [Securing Pull Requests](https://github.com/cdisc-org/analysis-concepts/wiki/GitHub-Pull-Requests)
   * [Security Settings]()
   * [Workflows]()
   * [Pro Git Book]()
