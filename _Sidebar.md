@@ -10,4 +10,4 @@
   * [Security Settings](https://github.com/cdisc-org/analysis-concepts/wiki/GitHub-Security-Settings)
   * [Workflows](https://github.com/cdisc-org/analysis-concepts/wiki/GitHub-Workflows)
   * [Pro Git Book](https://github.com/cdisc-org/analysis-concepts/wiki/Pro-Git)
-  * [Dependabot]()
+  * [Dependabot](https://github.com/cdisc-org/analysis-concepts/wiki/Using-Dependabot-to-Identify-Vulnerabilities-in-GitHub-Repository)
