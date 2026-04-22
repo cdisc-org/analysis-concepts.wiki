@@ -9,5 +9,5 @@
   * [Securing Pull Requests](https://github.com/cdisc-org/analysis-concepts/wiki/GitHub-Pull-Requests)
   * [Security Settings](https://github.com/cdisc-org/analysis-concepts/wiki/GitHub-Security-Settings)
   * [Workflows](https://github.com/cdisc-org/analysis-concepts/wiki/GitHub-Workflows)
-  * [Pro Git Book]()
+  * [Pro Git Book](https://github.com/cdisc-org/analysis-concepts/wiki/Pro-Git)
   * [Dependabot]()
